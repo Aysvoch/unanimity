@@ -1,0 +1,20 @@
+Jost - Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type/Jost)
+PT Serif - Copyright 2010 ParaType Inc., with Reserved Font Name "PT Serif"
+
+Both fonts are licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+PT Serif is used as a modified version (subset to Latin and Cyrillic, tools/font_subset.py) renamed "DKD Serif"
+(files dkd-serif*.woff2), as the Reserved Font Name "PT Serif" may not be used for Modified Versions. Jost is a Latin + Cyrillic subset.
+
+
+==============================================================================
+Смайлы (frontend/public/emoji)
+==============================================================================
+
+Fluent Emoji 3D - Copyright (c) Microsoft Corporation. MIT License.
+https://github.com/microsoft/fluentui-emoji
+
+Twemoji - Copyright 2019 Twitter, Inc and other contributors (графика - jdecked/twemoji).
+Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Изменения: файлы переименованы по кодам символов.
+
+Названия смайлов по-русски - Unicode CLDR, Unicode License v3, https://www.unicode.org/license.txt

@@ -1,0 +1,54 @@
+.brand:not(.head-ava), button.entry-brand {
+  --symbol-size: 40px;
+  --word-width: 120px;
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+button.entry-brand { --word-width: 128px; }
+.brand .logo-wrap { border-radius: 0; }
+.brand-symbol {
+  display: block;
+  flex: none;
+  width: var(--symbol-size);
+  height: var(--symbol-size);
+  background: url("/unanimity/img/img-cd13e837.webp") center / contain no-repeat;
+}
+/* Принудительное затемнение браузера осветляет сплошные заливки SVG.
+   Внешний SVG даёт точный контур, два слоя воспроизводят градиент оригинала. */
+.wm {
+  --word-shape: url("/unanimity/unanimity-light.svg");
+  --word-start: #31558B;
+  --word-end: #096C6B;
+  position: relative;
+  display: block;
+  width: var(--word-width);
+  max-width: 100%;
+  aspect-ratio: 1408 / 384;
+  flex: none;
+  -webkit-mask: var(--word-shape) center / contain no-repeat;
+  mask: var(--word-shape) center / contain no-repeat;
+}
+.wm svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: var(--word-start); }
+.wm svg + svg {
+  fill: var(--word-end);
+  -webkit-mask-image: linear-gradient(to right, transparent .14%, black);
+  mask-image: linear-gradient(to right, transparent .14%, black);
+}
+/* Выравниваем нижний край символа по буквам, оставляя хвост y ниже. */
+.brand .wm, .entry-brand .wm { margin-top: calc(var(--symbol-size) * .80 - var(--word-width) * .162); }
+.welcome-copy .wm { width: min(260px, 100%); }
+@media (min-width: 900px) {
+  .welcome-copy .wm { width: min(420px, 100%); }
+}
+@media (min-width: 900px), (min-width: 600px) and (hover: hover) and (pointer: fine) {
+  .side .brand { --symbol-size: 44px; --word-width: 136px; }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .wm {
+    --word-shape: url("/unanimity/unanimity-dark.svg"); --word-start: #A2BFE7; --word-end: #78C9BD;
+  }
+}
+:root[data-theme="dark"] .wm {
+  --word-shape: url("/unanimity/unanimity-dark.svg"); --word-start: #A2BFE7; --word-end: #78C9BD;
+}
